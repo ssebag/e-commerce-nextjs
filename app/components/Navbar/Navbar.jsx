@@ -11,14 +11,14 @@ function Navbar() {
   }
 
   const Menu = [
-    { id: 1, name: "About", path: "/about" },
     { id: 2, name: "Products", path: "/products" },
+    { id: 1, name: "About", path: "/about" },
     { id: 3, name: "Contact Us", path: "/contact" },
   ];
 
   return (
     <div className="flex items-center justify-between p-5 shadow-sm relative">
-      <Link href={"/"} className='text-yellow-400'>Hexashop</Link>
+      <Link href={"/"} className='font-bold text-yellow-400'>Hexashop</Link>
       <div className='hidden md:flex justify-between items-center w-[60%]'>
         <ul className='md:flex gap-8'>
           {Menu.map((item, index) => (
@@ -27,7 +27,7 @@ function Navbar() {
             </Link>
           ))}
         </ul>
-        <button className="bg-yellow-400 w-[75px] h-[50px] rounded-[10px] cursor-pointer">Logout</button>
+        <button className="font-bold bg-yellow-400 w-[75px] h-[50px] rounded-[10px] cursor-pointer">Login</button>
       </div>
       <div onClick={Toggle} className="md:hidden">
         <Image src={ListIcon}
